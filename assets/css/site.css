@@ -63,6 +63,7 @@ h2 { margin: 3.25rem 0 1.1rem; padding-bottom: 0.45rem; border-bottom: 1px solid
 .pub h3 a { color: var(--link); }
 .pub__authors { margin-top: 0.3rem; color: var(--soft); font-size: 0.95rem; line-height: 1.45; }
 .pub__authors b { color: var(--ink); font-weight: 650; }
+.pub__where { margin-top: 0.2rem; color: var(--soft); font-size: 0.9rem; font-style: italic; line-height: 1.4; }
 .pub__links { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; margin-top: 0.35rem; font-size: 0.95rem; }
 .authors-fold summary { cursor: pointer; list-style: none; }
 .authors-fold summary::-webkit-details-marker { display: none; }
@@ -72,9 +73,9 @@ h2 { margin: 3.25rem 0 1.1rem; padding-bottom: 0.45rem; border-bottom: 1px solid
 .authors-fold[open] .authors-fold__toggle { margin-left: 0; }
 
 /* teaching */
-.courses li { display: grid; grid-template-columns: 6.75rem minmax(0, 1fr); column-gap: 1rem; padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.courses li { padding: 0.55rem 0; border-top: 1px solid var(--line); }
 .courses li:first-child { border-top: 0; }
-.courses time, .courses span { color: var(--soft); }
+.courses span { color: var(--soft); }
 
 footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.875rem; }
 
@@ -91,6 +92,5 @@ footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--line
   .me { gap: 1.1rem; } .me img { width: 96px; height: 96px; } .me h1 { font-size: 1.7rem; }
   .pub { grid-template-columns: 7rem minmax(0, 1fr); }
   .jobs li { grid-template-columns: 2.75rem minmax(0, 1fr); } .jobs time { grid-column: 2; }
-  .courses li { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -19,7 +19,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="page">
   <nav class="menu" aria-label="Sections">
-    <a href="#about">Xingpeng Sun</a>
+    <a href="#about">Introduction</a>
     <a href="#publications">Publications</a>
     <a href="#teaching">Teaching</a>
   </nav>
@@ -38,7 +38,7 @@
       <ol class="tiles">
         <li class="tile"><div class="tile__art"><img src="assets/media/interest-solver.gif" width="640" height="480" alt="A quadruped robot carries a cube to a fixed robot arm, which picks it up and places it on a table." loading="lazy" decoding="async"></div><h3>Solver-grounded foundation models</h3><p>Rather than emitting trajectories directly, an LLM translates a task into a formal program, such as a mixed-integer or contact-implicit optimization problem, that a physical solver then solves and certifies. I use solver feedback as a learning signal, so models learn to write programs that are both solvable and correct, yielding manipulation plans with guarantees on dynamics, contact, and collision.</p></li>
         <li class="tile"><div class="tile__art"><img src="assets/media/interest-motion.gif" width="640" height="480" alt="A humanoid robot lifts a box from the floor, steps onto a platform, and places it on a shoulder-high shelf." loading="lazy" decoding="async"></div><h3>Physics-based robot motion modeling</h3><p>Loco-manipulation is a hybrid problem: discrete choices of which contacts to make or break are coupled with continuous whole-body motion. I study long-horizon, contact-rich multi-modal planning that reasons over both jointly and transfers across arms, quadrupeds, humanoids, and multi-robot teams without per-task engineering.</p></li>
-        <li class="tile"><div class="tile__art tile__art--fit"><img src="assets/media/mesh-deform.gif" alt="3D meshes before and after deformation." loading="lazy" decoding="async"></div><h3>Spatial and 3D intelligence</h3><p>Current VLMs remain weak at metric, geometric, and physical reasoning in 3D. I ground them in priors from graphics and geometry processing, enabling handle-based mesh deformation, viewpoint and inspection planning, and open-vocabulary embodied question answering.</p></li>
+        <li class="tile"><div class="tile__art tile__art--fit"><img src="assets/media/interest-3d.gif" width="640" height="360" alt="An airplane mesh before and after its wings are deformed." loading="lazy" decoding="async"></div><h3>Spatial and 3D intelligence</h3><p>Current VLMs remain weak at metric, geometric, and physical reasoning in 3D. I ground them in priors from graphics and geometry processing, enabling handle-based mesh deformation, viewpoint and inspection planning, and open-vocabulary embodied question answering.</p></li>
       </ol>
 
       <h2 id="internships">Industry internships</h2>
@@ -63,6 +63,7 @@
           <div>
             <h3><a href="https://arxiv.org/abs/2609.18669" rel="noopener">M³P-R1: Reinforcement Learning for Large Language Model Guided Multi-Modal Motion Planning via MIP Code Generation</a></h3>
             <div class="pub__authors"><b>Xingpeng Sun</b>, Zherong Pan, Kai Cheng, Xindi Tang, Syed Talha Bukhari, Aniket Bera</div>
+            <div class="pub__where">Conference on Robot Learning (CoRL), 2026</div>
           </div>
         </li>
         <li class="pub" id="mesh-deform">
@@ -76,6 +77,7 @@
           <div>
             <h3><a href="https://doi.org/10.1109/TVCG.2026.3695016" rel="noopener">Handle-Based Mesh Deformation Guided by Vision Language Model</a></h3>
             <div class="pub__authors"><b>Xingpeng Sun</b>, Shiyang Jia, Zherong Pan, Kui Wu, Aniket Bera</div>
+            <div class="pub__where">IEEE Transactions on Visualization and Computer Graphics (TVCG), 2026</div>
           </div>
         </li>
         <li class="pub" id="inspection">
@@ -89,45 +91,40 @@
           <div>
             <h3><a href="https://arxiv.org/abs/2506.02917" rel="noopener">Language-Guided Generation for Personalized Inspection Planning</a></h3>
             <div class="pub__authors"><b>Xingpeng Sun</b>, Zherong Pan, Xifeng Gao, Kui Wu, Aniket Bera</div>
+            <div class="pub__where">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</div>
           </div>
         </li>
         <li class="pub" id="efficienteqa">
           <p class="pub__venue">IROS <small>2025</small></p>
           <div class="pub__media">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="assets/media/efficienteqa.jpg">
-              <img src="assets/media/efficienteqa.gif" width="640" height="360" alt="A robot explores a home to answer an open question: scene map with path, VLM direction confidences, top-3 retrieved views, then the answer." loading="lazy" decoding="async">
-            </picture>
+            <img src="assets/media/efficienteqa.jpg" width="640" height="360" alt="Overview of EfficientEQA: a robot explores a home to answer an open-vocabulary question." loading="lazy" decoding="async">
           </div>
           <div>
             <h3><a href="https://doi.org/10.1109/IROS60139.2025.11247438" rel="noopener">EfficientEQA: An Efficient Approach to Open-Vocabulary Embodied Question Answering</a></h3>
             <div class="pub__authors">Kai Cheng*, Zhengyuan Li*, <b>Xingpeng Sun</b>, Byung-Cheol Min, Amrit Singh Bedi, Aniket Bera <span title="Equal contribution">(* equal contribution)</span></div>
+            <div class="pub__where">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025</div>
           </div>
         </li>
         <li class="pub" id="beyond-text">
           <p class="pub__venue">TMLR <small>2024</small></p>
           <div class="pub__media">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="assets/media/beyond-text.jpg">
-              <img src="assets/media/beyond-text.gif" width="640" height="360" alt="Hesitant spoken directions are transcribed and analysed for pitch, loudness and duration; an LLM then picks a cautious robot action." loading="lazy" decoding="async">
-            </picture>
+            <img src="assets/media/beyond-text.jpg" width="640" height="360" alt="Overview of Beyond Text: vocal cues in spoken directions inform an LLM's choice of robot action." loading="lazy" decoding="async">
           </div>
           <div>
             <h3><a href="https://arxiv.org/abs/2402.03494" rel="noopener">Beyond Text: Utilizing Vocal Cues to Improve Decision Making in LLMs for Robot Navigation Tasks</a></h3>
             <div class="pub__authors"><b>Xingpeng Sun</b>, Haoming Meng, Souradip Chakraborty, Amrit Singh Bedi, Aniket Bera</div>
+            <div class="pub__where">Transactions on Machine Learning Research (TMLR), 2024</div>
           </div>
         </li>
         <li class="pub" id="trustnavgpt">
           <p class="pub__venue">IROS <small>2024 · Oral</small></p>
           <div class="pub__media">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="assets/media/trustnavgpt.jpg">
-              <img src="assets/media/trustnavgpt.gif" width="640" height="360" alt="Hesitant spoken directions mislead a plain LLM navigator; TrustNavGPT&#x27;s pipeline reads vocal cues, then a robot dog reaches its destination." loading="lazy" decoding="async">
-            </picture>
+            <img src="assets/media/trustnavgpt.jpg" width="640" height="360" alt="Overview of TrustNavGPT: vocal cues in spoken directions guide an LLM-based robot navigator." loading="lazy" decoding="async">
           </div>
           <div>
             <h3><a href="https://doi.org/10.1109/IROS58592.2024.10801932" rel="noopener">TrustNavGPT: Modeling Uncertainty to Improve Trustworthiness of Audio-Guided LLM-Based Robot Navigation</a></h3>
             <div class="pub__authors"><b>Xingpeng Sun</b>, Yiran Zhang, Xindi Tang, Amrit Singh Bedi, Aniket Bera</div>
+            <div class="pub__where">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024 · Oral</div>
           </div>
         </li>
         <li class="pub" id="dl3dv">
@@ -141,6 +138,7 @@
           <div>
             <h3><a href="https://dl3dv-10k.github.io/DL3DV-10K/" rel="noopener">DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision</a></h3>
             <div class="pub__authors"><details class="authors-fold"><summary><span class="authors-fold__short">Lu Ling, Yichen Sheng, Zhi Tu, … <b>Xingpeng Sun</b>, … Aniket Bera</span><span class="authors-fold__toggle"><span class="when-closed">All 20 authors</span><span class="when-open">Fewer authors</span></span></summary><span class="authors-fold__full">Lu Ling, Yichen Sheng, Zhi Tu, Wentian Zhao, Cheng Xin, Kun Wan, Lantao Yu, Qianyu Guo, Zixun Yu, Yawen Lu, Xuanmao Li, <b>Xingpeng Sun</b>, Rohan Ashok, Aniruddha Mukherjee, Hao Kang, Xiangrui Kong, Gang Hua, Tianyi Zhang, Bedrich Benes, Aniket Bera</span></details></div>
+            <div class="pub__where">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024</div>
           </div>
         </li>
       </ol>
@@ -149,10 +147,10 @@
     <section id="teaching">
       <h2>Teaching</h2>
       <ol class="courses">
-        <li><time>Fall 2024</time><p>CS 592: Motion Planning<span>, Graduate course, Purdue University</span></p></li>
-        <li><time>Spring 2024</time><p>CS 177: Programming with Multimedia Objects<span>, Graduate Teaching Assistant, Purdue University</span></p></li>
-        <li><time>Fall 2023</time><p>CS 176: Data Engineering in Python<span>, Graduate Teaching Assistant, Purdue University</span></p></li>
-        <li><time>Spring 2021</time><p><a href="https://pages.cs.wisc.edu/~sharonli/courses/cs540_spring2021/index.html" rel="noopener">CS 540: Introduction to Artificial Intelligence</a><span>, Peer Mentor, University of Wisconsin–Madison</span></p></li>
+        <li><p>CS 592: Motion Planning<span>, Graduate course, Purdue University</span></p></li>
+        <li><p>CS 177: Programming with Multimedia Objects<span>, Graduate Teaching Assistant, Purdue University</span></p></li>
+        <li><p>CS 176: Data Engineering in Python<span>, Graduate Teaching Assistant, Purdue University</span></p></li>
+        <li><p>CS 540: Introduction to Artificial Intelligence<span>, Peer Mentor, University of Wisconsin–Madison</span></p></li>
       </ol>
     </section>
 
