@@ -16,11 +16,14 @@ a:hover { text-decoration: underline; }
 .skip:focus { top: 0.5rem; }
 
 .page { display: grid; grid-template-columns: 8rem minmax(0, 1fr); column-gap: 2.75rem; max-width: 1260px; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
-.menu { position: sticky; top: 3.5rem; align-self: start; padding-block: 0.9rem; border-block: 1px solid var(--line); }
+.menu { position: sticky; z-index: 1; top: 3.5rem; align-self: start; padding-block: 0.9rem; border-block: 1px solid var(--line); }
 .menu a { display: block; padding: 0.3rem 0; color: var(--soft); }
 .menu a:hover, .menu a[aria-current="true"] { color: var(--ink); text-decoration: none; }
 .menu a[aria-current="true"] { font-weight: 600; }
 
+/* soft tinted band behind the introduction, full width */
+.intro { padding-bottom: 2.75rem; background: #eef2f7; box-shadow: 0 0 0 100vmax #eef2f7; clip-path: inset(-100vmax -100vmax 0 -100vmax); }
+.intro + h2 { margin-top: 2.5rem; }
 .me { display: flex; align-items: center; gap: 1.75rem; }
 .me img { flex: none; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
 .me h1 { font-size: 2.1rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
@@ -89,7 +92,7 @@ footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--line
 
 @media (max-width: 860px) {
   .page { grid-template-columns: 1fr; padding-top: 1.25rem; }
-  .menu { position: static; display: flex; gap: 1.25rem; margin-bottom: 1.75rem; padding-block: 0.5rem; }
+  .menu { position: relative; top: 0; display: flex; gap: 1.25rem; margin-bottom: 1.75rem; padding-block: 0.5rem; }
   .pub { grid-template-columns: 9rem minmax(0, 1fr); }
   .pub__venue { grid-column: 1 / -1; margin-bottom: 0.5rem; }
   .pub__venue small { display: inline; margin: 0 0 0 0.5rem; }
