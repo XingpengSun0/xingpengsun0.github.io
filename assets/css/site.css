@@ -1,0 +1,96 @@
+/* Xingpeng Sun, homepage. Plain and clean: one column, a small menu on the left. */
+:root {
+  --ink: #1b1d21; --soft: #555b64; --line: #e3e5e8; --link: #1a56b0; --bg: #ffffff;
+  --font: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.skip { position: absolute; left: 1rem; top: -4rem; padding: 0.5rem 0.8rem; background: var(--ink); color: #fff; }
+.skip:focus { top: 0.5rem; }
+
+.page { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 3.5rem; max-width: 1080px; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.menu { position: sticky; top: 3.5rem; align-self: start; padding-block: 0.9rem; border-block: 1px solid var(--line); }
+.menu a { display: block; padding: 0.3rem 0; color: var(--soft); }
+.menu a:hover, .menu a[aria-current="true"] { color: var(--ink); text-decoration: none; }
+.menu a[aria-current="true"] { font-weight: 600; }
+
+.me { display: flex; align-items: center; gap: 1.75rem; }
+.me img { flex: none; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
+.me h1 { font-size: 2.1rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+.me p { margin-top: 0.3rem; color: var(--soft); }
+.contact { display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem; margin-top: 0.6rem; }
+.bio { margin-top: 1.75rem; }
+
+section { scroll-margin-top: 1.5rem; }
+h2 { margin: 3.25rem 0 1.1rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--line); font-size: 1.45rem; font-weight: 700; letter-spacing: -0.015em; }
+
+/* research interests */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.tile__art { aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.tile__art img { width: 100%; height: 100%; object-fit: cover; }
+.tile__art--fit img { object-fit: contain; }
+.tile h3 { margin-top: 0.65rem; font-size: 1rem; font-weight: 650; line-height: 1.25; }
+.tile p { margin-top: 0.2rem; color: var(--soft); font-size: 0.9rem; line-height: 1.4; }
+.dg .w { fill: none; stroke: #f4f2ec; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.dg .m { fill: none; stroke: rgba(255, 255, 255, 0.32); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+.dg .g { fill: none; stroke: #e8c872; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dg .gf { fill: #e8c872; } .dg .nf { fill: #0d0f12; } .dg .wf { fill: #f4f2ec; }
+.dg text { fill: rgba(255, 255, 255, 0.55); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 9px; }
+.dg text.gt { fill: #e8c872; }
+
+/* internships */
+.jobs li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; align-items: center; column-gap: 1rem; padding: 0.6rem 0; border-top: 1px solid var(--line); }
+.jobs li:first-child { border-top: 0; }
+.jobs img { width: auto; height: auto; max-width: 3.25rem; max-height: 2.4rem; margin: auto; }
+.jobs span { color: var(--soft); }
+.jobs time { color: var(--soft); font-size: 0.95rem; white-space: nowrap; }
+
+/* publications: venue | animation | text */
+.pub { display: grid; grid-template-columns: 5.5rem 9rem minmax(0, 1fr); column-gap: 1.1rem; align-items: center; padding: 0.8rem 0; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+.pub:first-child { border-top: 0; padding-top: 0.25rem; }
+.pub__venue { padding-top: 0.1rem; font-weight: 700; line-height: 1.3; }
+.pub__venue small { display: block; color: var(--soft); font-size: 0.8rem; font-weight: 400; }
+.pub__media { aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.pub__media img { width: 100%; height: 100%; object-fit: cover; }
+.pub h3 { font-size: 1.05rem; font-weight: 650; line-height: 1.3; }
+.pub h3 a { color: var(--link); }
+.pub__authors { margin-top: 0.3rem; color: var(--soft); font-size: 0.95rem; line-height: 1.45; }
+.pub__authors b { color: var(--ink); font-weight: 650; }
+.pub__links { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; margin-top: 0.35rem; font-size: 0.95rem; }
+.authors-fold summary { cursor: pointer; list-style: none; }
+.authors-fold summary::-webkit-details-marker { display: none; }
+.authors-fold__toggle { margin-left: 0.4em; color: var(--link); white-space: nowrap; }
+.authors-fold .when-open, .authors-fold[open] .when-closed, .authors-fold[open] .authors-fold__short { display: none; }
+.authors-fold[open] .when-open { display: inline; }
+.authors-fold[open] .authors-fold__toggle { margin-left: 0; }
+
+/* teaching */
+.courses li { display: grid; grid-template-columns: 6.75rem minmax(0, 1fr); column-gap: 1rem; padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.courses li:first-child { border-top: 0; }
+.courses time, .courses span { color: var(--soft); }
+
+footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.875rem; }
+
+@media (max-width: 860px) {
+  .page { grid-template-columns: 1fr; padding-top: 1.25rem; }
+  .menu { position: static; display: flex; gap: 1.25rem; margin-bottom: 1.75rem; padding-block: 0.5rem; }
+  .pub { grid-template-columns: 9rem minmax(0, 1fr); }
+  .pub__venue { grid-column: 1 / -1; margin-bottom: 0.5rem; }
+  .pub__venue small { display: inline; margin-left: 0.5rem; }
+}
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .tiles { grid-template-columns: 1fr; }
+  .me { gap: 1.1rem; } .me img { width: 96px; height: 96px; } .me h1 { font-size: 1.7rem; }
+  .pub { grid-template-columns: 7rem minmax(0, 1fr); }
+  .jobs li { grid-template-columns: 2.75rem minmax(0, 1fr); } .jobs time { grid-column: 2; }
+  .courses li { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
